@@ -14,8 +14,8 @@ Selamat datang di repositori dokumentasi proyek teknis saya di bidang **Robotika
 ### 2. [`03-arduino-sensor-testing`](./03-arduino-sensor-testing)
 Kumpulan kode uji coba (*prototyping* & kalibrasi) berbagai modul sensor, aktuator, dan logika kendali dasar menggunakan **Arduino IDE (C/C++)** sebagai bahan eksperimen dan pembelajaran robotika dasar.
 
-### 3. [`04-arduino-libraries`](./04-arduino-libraries)
-Pustaka (*library*) pendukung komponen perangkat keras dan modul sensor yang digunakan dalam rangkaian proyek mikrokontroler.
+### 3. [`04-arduino-libraries.zip`](./04-arduino-libraries.zip)
+Arsip pustaka (*library*) pendukung komponen perangkat keras dan modul sensor yang dapat langsung diimpor ke Arduino IDE.
 
 ---
 

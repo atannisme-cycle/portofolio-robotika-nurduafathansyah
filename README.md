@@ -1,4 +1,4 @@
-# Portofolio Robotika & Otomasi — Nur Dua Fathansyah, S.T.
+# Portofolio Robotika & Otomasi — Nur Dua Fathansyah, S.T
 
 Selamat datang di repositori dokumentasi proyek teknis saya di bidang **Robotika, Mikrokontroler (Arduino), dan Elektronika**. Repositori ini disusun sebagai portofolio pendukung untuk posisi **Pengajar / Instruktur Robotika**.
 
